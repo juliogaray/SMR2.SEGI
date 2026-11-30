@@ -205,7 +205,7 @@ Usar método seguro explicado antes.
 
 ---
 
-## 8. Extensión opcional: ataque forense simulado
+## 8. Ataque forense simulado
 
 1. Apagar la VM.
 2. Arrancar con un Live-CD.
