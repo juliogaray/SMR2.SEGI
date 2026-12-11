@@ -315,7 +315,7 @@ Si has seguido todos los pasos correctamente, deberías poder acceder a la pági
 
 Comprueba que el idioma español está disponible (también lo estará el inglés, pero los demás idiomas estarán marcados en gris como «no seleccionables», simplemente porque no están instalados como [*locales*](https://es.wikipedia.org/wiki/Configuraci%C3%B3n_regional) en el sistema operativo). Si deseas instalar otros idiomas, asegúrate de que están instalados como locales del sistema y, si es necesario, sigue los pasos vistos para el castellano.
 
-Si todo está bien, apaga el servidor y toma una instantánea. Después puedes seguir con la [segunda parte de este tutorial](https://julio.iespacomolla.es/SMR2.SEGI/SEGI6.4P%20-%20Zabbix%20II.md).
+Si todo está bien, apaga el servidor y toma una instantánea. Después puedes seguir con la [segunda parte de este tutorial](https://juliogaray.github.io/SMR2.SEGI/Práctica_5.7-Zabbix_II.html).
 
 &nbsp;
 

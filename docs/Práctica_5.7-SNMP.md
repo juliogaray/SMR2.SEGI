@@ -113,7 +113,7 @@ Guarda las capturas para entregarlas como parte del resultado de esta práctica.
 
 ## Paso 5: Configura el servidor Zabbix para monitorizar tus dos servidores
 
-Usa [este tutorial](https://raw.githubusercontent.com/juliogaray/SMR2.SEGI/main/docs/SEGI6.4P%20-%20Zabbix%20II.md) para configurar Zabbix desde el interfaz web, y agregar los dos servidores a tu servidor Zabbix.
+Usa [este tutorial](https://juliogaray.github.io/SMR2.SEGI/Práctica_5.7-Zabbix_I.html) para configurar Zabbix desde el interfaz web, y agregar los dos servidores a tu servidor Zabbix.
 
 > NOTA: el tutorial está adaptado de otra práctica, y es posible que no todos los pasos estén completamente claros, o que falten algunos. Si es así, avisa a tu profesor(a).
 
