@@ -148,6 +148,8 @@ LUKS permite **hasta 8 _passphrases_ distintas**.
 sudo cryptsetup luksAddKey /dev/sdaX
 ```
 
+Confírmalo con `luksDump`.
+
 Cada _slot_ almacena una copia cifrada de la _master key._ El cifrado de datos **no cambia**, solo la forma de desbloquearlo.
 
 ### 5.3 Eliminar una clave
@@ -186,17 +188,9 @@ Si no se cifra, es un objetivo prioritario para análisis forense.
 
 ---
 
-## 7. Ejercicios prácticos
+## 7. Preguntas
 
-### A) Añadir una segunda passphrase LUKS.
-
-Confirmar con `luksDump`.
-
-### B) Cambiar la _passphrase_ principal.
-
-Usar método seguro explicado antes.
-
-### C) Explicar por escrito:
+### Explica por escrito:
 
 * Qué cifra LUKS.
 * Qué no cifra.
